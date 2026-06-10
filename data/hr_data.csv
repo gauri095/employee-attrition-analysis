@@ -1,0 +1,31 @@
+EmployeeID,Age,Gender,Department,JobRole,MonthlyIncome,YearsAtCompany,OverTime,JobSatisfaction,WorkLifeBalance,Attrition
+1001,25,Male,Sales,Sales Executive,3500,2,Yes,2,2,Yes
+1002,34,Female,HR,HR Manager,7500,8,No,4,4,No
+1003,29,Male,IT,Software Engineer,6200,4,Yes,3,2,Yes
+1004,41,Female,Finance,Accountant,6800,10,No,4,4,No
+1005,23,Male,Sales,Sales Representative,3000,1,Yes,1,1,Yes
+1006,37,Female,IT,Senior Developer,9000,12,No,4,4,No
+1007,31,Male,Marketing,Marketing Executive,5500,5,Yes,2,2,Yes
+1008,45,Female,Finance,Finance Manager,11000,15,No,4,4,No
+1009,28,Male,IT,System Administrator,5800,3,Yes,3,2,Yes
+1010,39,Female,HR,Recruiter,5000,7,No,3,3,No
+1011,26,Male,Sales,Sales Executive,4000,2,Yes,2,2,Yes
+1012,42,Female,IT,Project Manager,12000,14,No,4,4,No
+1013,30,Male,Marketing,SEO Specialist,4800,4,Yes,2,2,Yes
+1014,36,Female,Finance,Financial Analyst,7200,8,No,3,4,No
+1015,24,Male,Sales,Sales Representative,3200,1,Yes,1,1,Yes
+1016,44,Female,IT,Architect,13500,18,No,4,4,No
+1017,33,Male,HR,HR Executive,5200,6,Yes,2,3,Yes
+1018,40,Female,Marketing,Marketing Manager,9500,11,No,4,4,No
+1019,27,Male,IT,Software Engineer,6100,3,Yes,3,2,Yes
+1020,38,Female,Finance,Accountant,6900,9,No,4,4,No
+1021,29,Female,Sales,Sales Executive,4300,3,Yes,2,2,Yes
+1022,46,Male,IT,IT Manager,14000,20,No,4,4,No
+1023,35,Female,Marketing,Content Strategist,6000,7,No,3,3,No
+1024,22,Male,Sales,Sales Representative,2800,1,Yes,1,1,Yes
+1025,32,Female,Finance,Financial Analyst,7100,6,No,3,4,No
+1026,27,Male,IT,Software Engineer,5900,2,Yes,2,2,Yes
+1027,43,Female,HR,HR Manager,9800,15,No,4,4,No
+1028,30,Male,Marketing,Digital Marketer,5100,4,Yes,2,2,Yes
+1029,39,Female,Finance,Finance Manager,10500,12,No,4,4,No
+1030,25,Male,IT,Support Engineer,4500,2,Yes,2,2,Yes
